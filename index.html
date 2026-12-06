@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2>Student Portal</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#registration">Registration</a>
+            <a href="#students">Students</a>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main class="container" id="home">
+
+        <div class="heading">
+            <h1>Student Registration Form</h1>
+            <p>Register your details using the form below.</p>
+        </div>
+
+        <!-- Registration Form -->
+        <section class="form-card" id="registration">
+
+            <h2>Personal Information</h2>
+
+            <form id="studentForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="name">Student Name *</label>
+                        <input type="text" id="name" placeholder="Enter full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="father">Father's Name *</label>
+                        <input type="text" id="father" placeholder="Enter father's name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender *</label>
+                        <select id="gender" required>
+                            <option value="">Select Gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="Enter email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number *</label>
+                        <input type="tel" id="mobile" placeholder="10 digit mobile number"
+                               maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="qualification">Qualification *</label>
+                        <select id="qualification" required>
+                            <option value="">Select Qualification</option>
+                            <option>High School</option>
+                            <option>Intermediate</option>
+                            <option>Diploma</option>
+                            <option>Graduation</option>
+                            <option>Post Graduation</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Course *</label>
+                        <input type="text" id="course" placeholder="Enter course name" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="address">Address *</label>
+                        <textarea id="address" rows="3"
+                                  placeholder="Enter your address" required></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="photo">Student Photo</label>
+                        <input type="file" id="photo" accept="image/*">
+                    </div>
+
+                </div>
+
+                <div class="buttons">
+                    <button type="submit" class="submit-btn">Register Student</button>
+                    <button type="reset" class="reset-btn">Reset Form</button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Registered Students -->
+        <section class="students-section" id="students">
+            <h2>Registered Students</h2>
+
+            <input type="text" id="search"
+                   placeholder="Search student by name or roll number">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll No.</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Mobile</th>
+                            <th>Course</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentList">
+                        <!-- JavaScript will display students here -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Registration Portal | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
